@@ -5,6 +5,8 @@ const generationWorks = [
   ['campus-romance', '校園戀愛', 'vertical', '00:34.1'],
   ['period-drama', '歷史古裝', 'horizontal', '00:44.9'],
   ['revenge', '逆襲復仇', 'vertical', '00:47.0'],
+  ['melodrama', '狗血劇情', 'horizontal', '00:23.5'],
+  ['racing', '賽車競技', 'horizontal', '00:49.1'],
 ].map(([slug, title, orientation, duration], index) => ({
   id: `aicg-${slug}`,
   title,
